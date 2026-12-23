@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "N": {
+      "tag": "c:nuggets/enchanted_gold"
+    },
+    "I": {
+      "tag": "c:ingots/enchanted_gold"
+    }
+  },
+  "pattern": [
+    " N ",
+    "IIN",
+    " I"
+  ],
+  "result": {
+    "count": 1,
+    "id": "ctdtweaks:bit_shearer"
+  }
+}

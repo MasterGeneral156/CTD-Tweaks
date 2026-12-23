@@ -2,7 +2,7 @@ package com.themastergeneral.ctdtweaks;
 
 import com.themastergeneral.ctdcore.helpers.ModUtils;
 import com.themastergeneral.ctdtweaks.items.ItemConstants;
-import net.minecraft.core.registries.Registries;
+import com.themastergeneral.ctdtweaks.registries.ItemRegistry;import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.CreativeModeTab;
 import net.neoforged.neoforge.registries.DeferredHolder;
@@ -18,22 +18,29 @@ public class CTDTweaksTab {
             .icon(() -> ItemConstants.enchanted_gold_ingot.getDefaultInstance())
             .title(ModUtils.displayTranslation("itemGroup.ctdtweaks"))
             .displayItems((parameters, ev) -> {
+
                 ev.accept(ItemConstants.combat_core);
+                ev.accept(ItemConstants.bit_shearer);
+
+                ev.accept(ItemConstants.pocket_cobble_generator);
+                ev.accept(ItemConstants.smite_tool);
+                ev.accept(ItemConstants.repair_charm);
+
                 ev.accept(ItemConstants.enchanted_gold_ingot);
                 ev.accept(ItemConstants.enchanted_gold_nugget);
-
-                ev.accept(ItemConstants.steamed_carrot);
-                ev.accept(ItemConstants.roasted_beetroot);
-                ev.accept(ItemConstants.dough_ball);
-                ev.accept(ItemConstants.toasted_bread);
-
                 ev.accept(ItemConstants.coal_wither);
                 ev.accept(ItemConstants.nugget_charcoal);
                 ev.accept(ItemConstants.nugget_coal);
 
-                ev.accept(ItemConstants.smite_tool);
+                ev.accept(ItemConstants.steamed_carrot);
+                ev.accept(ItemConstants.roasted_beetroot);
+                ev.accept(ItemConstants.toasted_bread);
+                ev.accept(ItemConstants.player_bit);
+                ev.accept(ItemConstants.villager_bit);
 
-                ev.accept(ItemConstants.pocket_cobble_generator);
-                ev.accept(ItemConstants.repair_charm);
+                ev.accept(ItemConstants.dough_ball);
+                ev.accept(ItemRegistry.raw_player_bit.get());
+                ev.accept(ItemRegistry.raw_villager_bit.get());
+
             }).build());
 }

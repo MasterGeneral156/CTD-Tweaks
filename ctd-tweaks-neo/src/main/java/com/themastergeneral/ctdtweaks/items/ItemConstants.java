@@ -16,6 +16,14 @@ public class ItemConstants {
     public static CTDConsumableItem dough_ball = new CTDConsumableItem(2, 0.2F);
     public static CTDConsumableItem toasted_bread = new CTDConsumableItem(5, 0.7F);
 
+    /** Food Bits */
+    public static CTDConsumableItem player_bit = new CTDConsumableItem(4, 0.2F);
+    public static CTDConsumableItem villager_bit = new CTDConsumableItem(2, 0.05F);
+
+    /** Raw Food Bits */
+    public static CTDConsumableItem raw_player_bit = new CTDConsumableItem(1, 0.05F);
+    public static CTDConsumableItem raw_villager_bit = new CTDConsumableItem(1, 0.05F);
+
     /** Fuel Items */
     public static CTDFuelItem nugget_coal = new CTDFuelItem(200);
     public static CTDFuelItem nugget_charcoal = new CTDFuelItem(200);
@@ -28,6 +36,7 @@ public class ItemConstants {
 
     /** Tools / Weapons */
     public static SmiteTool smite_tool = new SmiteTool(64);
+    public static BitShearer bit_shearer = new BitShearer(96);
 
 
     /** Curios Items */

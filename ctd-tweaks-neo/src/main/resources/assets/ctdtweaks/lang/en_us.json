@@ -10,6 +10,12 @@
 	"item.ctdtweaks.toasted_bread": "Toasted Bread",
 	"item.ctdtweaks.dough_ball": "Raw Dough Ball",
 
+	"item.ctdtweaks.player_bit": "Player Bit",
+	"item.ctdtweaks.villager_bit": "Villager Bit",
+
+	"item.ctdtweaks.raw_player_bit": "Raw Player Bit",
+	"item.ctdtweaks.raw_villager_bit": "Raw Villager Bit",
+
 	"item.ctdtweaks.pocket_cobble_generator": "Pocket Cobble Generator",
 	"item.ctdtweaks.pocket_cobble_generator.desc": "Generates 1 Cobble every second. \nRequires Lava/Water bucket in inventory.",
 	"item.ctdtweaks.repair_charm": "Repair Charm",
@@ -20,6 +26,7 @@
 	"item.ctdtweaks.enchanted_gold_nugget": "Enchanted Gold Nugget",
 	"item.ctdtweaks.combat_core": "Combat Core",
 	"item.ctdtweaks.smite_tool": "Smite Stick",
+	"item.ctdtweaks.bit_shearer": "Bit Shearer",
 
 	"ctdtweaks.enchantedgold.no_xp": "You need at least 1 XP level to do this"
 }

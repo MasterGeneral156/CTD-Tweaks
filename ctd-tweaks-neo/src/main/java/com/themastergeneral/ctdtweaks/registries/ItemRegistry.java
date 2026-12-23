@@ -17,6 +17,16 @@ public class ItemRegistry {
     public static final Supplier<Item> dough_ball = ITEMS.register("dough_ball", () -> ItemConstants.dough_ball);
     public static final Supplier<Item> toasted_bread = ITEMS.register("toasted_bread", () -> ItemConstants.toasted_bread);
 
+
+    /** Bits */
+    public static final Supplier<Item> player_bit = ITEMS.register("player_bit", () -> ItemConstants.player_bit);
+    public static final Supplier<Item> villager_bit = ITEMS.register("villager_bit", () -> ItemConstants.villager_bit);
+
+    /** Raw Bits */
+    public static final Supplier<Item> raw_player_bit = ITEMS.register("raw_player_bit", () -> ItemConstants.raw_player_bit);
+    public static final Supplier<Item> raw_villager_bit = ITEMS.register("raw_villager_bit", () -> ItemConstants.raw_villager_bit);
+
+
     /** Fuel Items */
     public static final Supplier<Item> nugget_charcoal = ITEMS.register("nugget_charcoal", () -> ItemConstants.nugget_charcoal);
     public static final Supplier<Item> nugget_coal = ITEMS.register("nugget_coal", () -> ItemConstants.nugget_coal);
@@ -29,6 +39,7 @@ public class ItemRegistry {
 
     /** Tools / Weapons */
     public static final Supplier<Item> smite_tool = ITEMS.register("smite_tool", () -> ItemConstants.smite_tool);
+    public static final Supplier<Item> bit_shearer = ITEMS.register("bit_shearer", () -> ItemConstants.bit_shearer);
 
     /** Curios Items */
     //Artifacts

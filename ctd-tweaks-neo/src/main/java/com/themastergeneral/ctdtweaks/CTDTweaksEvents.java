@@ -56,9 +56,14 @@ public class CTDTweaksEvents {
     @SubscribeEvent
     public static void onPlayerJoin(PlayerEvent.PlayerLoggedInEvent event) {
 
+        String SunnUUID = "656fbf9e-ebe1-4340-b219-e06470dc5dd0";
         Player player = event.getEntity();
         if (EntityHelper.isMasterGeneral(player)) {
             player.sendSystemMessage(ModUtils.displayString("Greetings and welcome, master..."));
+        }
+        if (player.getStringUUID().equals(SunnUUID)) {
+            player.sendSystemMessage(ModUtils.displayString("REEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE ITS SUNNI BOI " +
+                    "REEEEEEEEE. WHEN MC? WHEN PZ? WYA WYD WYW WYA WYA WANNA PLAY?"));
         }
     }
 }

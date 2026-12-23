@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "cookingtime": 600,
+  "experience": 0.35,
+  "ingredient": {
+    "item": "ctdtweaks:raw_villager_bit"
+  },
+  "result": {
+    "id": "ctdtweaks:villager_bit"
+  }
+}
