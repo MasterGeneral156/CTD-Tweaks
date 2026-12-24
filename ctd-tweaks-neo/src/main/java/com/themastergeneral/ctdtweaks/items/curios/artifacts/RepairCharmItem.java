@@ -18,9 +18,20 @@ import java.util.List;
 
 public class RepairCharmItem extends CTDItem implements ICurioItem {
 
+    protected int tpr;
+    protected int rpt;
+    public RepairCharmItem(int ticksPerRepair, int repairsPerTick)
+    {
+        super(new Properties().stacksTo(1));
+        rpt=repairsPerTick;
+        tpr=ticksPerRepair;
+    }
+
     public RepairCharmItem()
     {
         super(new Properties().stacksTo(1));
+        rpt=1;
+        tpr=20;
     }
 
     @Override
@@ -45,8 +56,8 @@ public class RepairCharmItem extends CTDItem implements ICurioItem {
             }
             if (slotID > -1) {
                 ItemStack itemstack1 = player.getInventory().getItem(slotID);
-                itemstack1.setDamageValue(itemstack1.getDamageValue() - 1);
-                player.getCooldowns().addCooldown(this.asItem(), 20);
+                itemstack1.setDamageValue(itemstack1.getDamageValue() - rpt);
+                player.getCooldowns().addCooldown(this.asItem(), tpr);
             }
         }
     }
