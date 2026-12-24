@@ -16,7 +16,7 @@ public class CTDTweaksTab {
 
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> CTDTWEAKS_TAB = CREATIVE_MODE_TABS.register("ctdtweaks_tab", () -> CreativeModeTab.builder()
             .icon(() -> ItemConstants.enchanted_gold_ingot.getDefaultInstance())
-            .title(ModUtils.displayTranslation("itemGroup.ctdtweaks"))
+            .title(ModUtils.displayTranslation("itemgroup.ctdtweaks.tab"))
             .displayItems((parameters, ev) -> {
 
                 ev.accept(ItemConstants.combat_core);
