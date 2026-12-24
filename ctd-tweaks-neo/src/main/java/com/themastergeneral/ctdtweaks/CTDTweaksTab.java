@@ -21,6 +21,7 @@ public class CTDTweaksTab {
 
                 ev.accept(ItemConstants.combat_core);
                 ev.accept(ItemConstants.bit_shearer);
+                ev.accept(ItemConstants.enchanted_gold_wrench);
 
                 ev.accept(ItemConstants.pocket_cobble_generator);
                 ev.accept(ItemConstants.smite_tool);

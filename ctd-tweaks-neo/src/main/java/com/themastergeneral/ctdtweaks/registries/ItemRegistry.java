@@ -46,7 +46,7 @@ public class ItemRegistry {
     public static final Supplier<Item> smite_tool = ITEMS.register("smite_tool", () -> ItemConstants.smite_tool);
     public static final Supplier<Item> bit_shearer = ITEMS.register("bit_shearer", () -> ItemConstants.bit_shearer);
     public static final Supplier<Item> juicer = ITEMS.register("juicer", () -> ItemConstants.juicer);
-
+    public static final Supplier<Item> enchanted_gold_wrench = ITEMS.register("enchanted_gold_wrench", () -> ItemConstants.enchanted_gold_wrench);
 
 
     /** Curios Items */
