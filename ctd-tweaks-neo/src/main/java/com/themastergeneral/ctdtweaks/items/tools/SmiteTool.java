@@ -34,7 +34,7 @@ public class SmiteTool extends CTDDurabilityItem {
 
                     level.addFreshEntity(lightningBolt);
                     player.getCooldowns().addCooldown(this, 1200);
-                    stack.hurtAndBreak(1, player, slot);
+                    stack.setDamageValue(stack.getDamageValue() + 1);
                 }
             }
         }

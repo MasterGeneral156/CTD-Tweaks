@@ -41,8 +41,9 @@ public class ItemConstants {
     public static CTDDurabilityItem juicer = new CTDDurabilityItem(new Item.Properties(), 196);
 
     /** Tools / Weapons */
-    public static SmiteTool smite_tool = new SmiteTool(384);
-    public static BitShearer bit_shearer = new BitShearer(196);
+    public static SmiteTool smite_tool = new SmiteTool(196);
+    public static BitShearer bit_shearer = new BitShearer(384);
+    public static CTDDurabilityItem enchanted_gold_wrench = new CTDDurabilityItem(new Item.Properties(), 384);
 
 
     /** Curios Items */

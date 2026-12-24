@@ -53,7 +53,7 @@ public class CobbleGenItem extends CTDItem implements ICurioItem
     {
         int lava = player.getInventory().countItem(Items.LAVA_BUCKET);
         int water = player.getInventory().countItem(Items.WATER_BUCKET);
-        int cobble = player.getInventory().countItem(Blocks.COBBLESTONE.asItem());
+        int cobble = player.getInventory().countItem(Items.COBBLESTONE);
 
         if (lava == 0)
             return false;
@@ -65,7 +65,7 @@ public class CobbleGenItem extends CTDItem implements ICurioItem
     private void genCobble(Player player, ItemStack stack)
     {
         if (!player.getCooldowns().isOnCooldown(stack.getItem())) {
-            player.addItem(new ItemStack(Blocks.COBBLESTONE));
+            player.addItem(new ItemStack(Items.COBBLESTONE));
             player.awardStat(Stats.ITEM_USED.get(this));
             player.getCooldowns().addCooldown(stack.getItem(), 20);
         }
