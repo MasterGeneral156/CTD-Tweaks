@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "tag": "c:crops/beetroot"
+    },
+    "J": {
+      "item": "ctdtweaks:juicer", "data": 32767
+    }
+  },
+  "pattern": [
+    "F",
+    "J"
+  ],
+  "result": {
+    "id": "ctdtweaks:beetroot_juice"
+  }
+}

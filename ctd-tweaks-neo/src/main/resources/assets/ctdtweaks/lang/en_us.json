@@ -19,6 +19,10 @@
 	"item.ctdtweaks.purpur_drink": "Purpur Drink",
 	"item.ctdtweaks.apple_juice": "Apple Juice",
 	"item.ctdtweaks.carrot_juice": "Carrot Juice",
+	"item.ctdtweaks.beetroot_juice": "Beetroot Juice",
+	"item.ctdtweaks.melon_juice": "Melon Juice",
+	"item.ctdtweaks.glowberry_juice": "Glow Berries Juice",
+	"item.ctdtweaks.sweetberry_juice": "Sweet Berries Juice",
 
 	"item.ctdtweaks.pocket_cobble_generator": "Pocket Cobble Generator",
 	"item.ctdtweaks.pocket_cobble_generator.desc": "Generates 1 Cobble every second. \nRequires Lava & Water buckets in inventory.",

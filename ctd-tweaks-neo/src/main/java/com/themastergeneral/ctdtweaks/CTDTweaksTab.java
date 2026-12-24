@@ -43,6 +43,10 @@ public class CTDTweaksTab {
                 ev.accept(ItemConstants.apple_juice);
                 ev.accept(ItemConstants.carrot_juice);
                 ev.accept(ItemConstants.purpur_drink);
+                ev.accept(ItemConstants.melon_juice);
+                ev.accept(ItemConstants.beetroot_juice);
+                ev.accept(ItemConstants.sweetberry_juice);
+                ev.accept(ItemConstants.glowberry_juice);
 
                 ev.accept(ItemConstants.dough_ball);
                 ev.accept(ItemRegistry.raw_player_bit.get());

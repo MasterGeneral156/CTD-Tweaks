@@ -22,6 +22,10 @@ public class ItemRegistry {
     public static final Supplier<Item> apple_juice = ITEMS.register("apple_juice", () -> ItemConstants.apple_juice);
     public static final Supplier<Item> carrot_juice = ITEMS.register("carrot_juice", () -> ItemConstants.carrot_juice);
     public static final Supplier<Item> purpur_drink = ITEMS.register("purpur_drink", () -> ItemConstants.purpur_drink);
+    public static final Supplier<Item> sweetberry_juice = ITEMS.register("sweetberry_juice", () -> ItemConstants.sweetberry_juice);
+    public static final Supplier<Item> glowberry_juice = ITEMS.register("glowberry_juice", () -> ItemConstants.glowberry_juice);
+    public static final Supplier<Item> beetroot_juice = ITEMS.register("beetroot_juice", () -> ItemConstants.beetroot_juice);
+    public static final Supplier<Item> melon_juice = ITEMS.register("melon_juice", () -> ItemConstants.melon_juice);
 
     /** Bits */
     public static final Supplier<Item> player_bit = ITEMS.register("player_bit", () -> ItemConstants.player_bit);

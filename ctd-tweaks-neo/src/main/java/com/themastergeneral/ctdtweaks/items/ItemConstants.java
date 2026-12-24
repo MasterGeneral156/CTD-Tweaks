@@ -19,7 +19,11 @@ public class ItemConstants {
     /** Juices & Drinks */
     public static CTDConsumableItem apple_juice = new CTDConsumableItem(4, 0.8F);
     public static CTDConsumableItem carrot_juice = new CTDConsumableItem(3, 1F);
-    public static CTDConsumableItem purpur_drink = new CTDConsumableItem(4, 0.4F);
+    public static CTDConsumableItem purpur_drink = new CTDConsumableItem(4, 0.6F);
+    public static CTDConsumableItem sweetberry_juice = new CTDConsumableItem(2, 0.4F);
+    public static CTDConsumableItem glowberry_juice = new CTDConsumableItem(3, 0.8F);
+    public static CTDConsumableItem melon_juice = new CTDConsumableItem(3, 0.6F);
+    public static CTDConsumableItem beetroot_juice = new CTDConsumableItem(3, 0.8F);
 
     /** Food Bits */
     public static CTDConsumableItem player_bit = new CTDConsumableItem(4, 0.2F);
