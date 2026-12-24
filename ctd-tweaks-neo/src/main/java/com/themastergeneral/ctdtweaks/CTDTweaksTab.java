@@ -25,6 +25,7 @@ public class CTDTweaksTab {
                 ev.accept(ItemConstants.pocket_cobble_generator);
                 ev.accept(ItemConstants.smite_tool);
                 ev.accept(ItemConstants.repair_charm);
+                ev.accept(ItemConstants.juicer);
 
                 ev.accept(ItemConstants.enchanted_gold_ingot);
                 ev.accept(ItemConstants.enchanted_gold_nugget);
@@ -37,6 +38,10 @@ public class CTDTweaksTab {
                 ev.accept(ItemConstants.toasted_bread);
                 ev.accept(ItemConstants.player_bit);
                 ev.accept(ItemConstants.villager_bit);
+
+                ev.accept(ItemConstants.apple_juice);
+                ev.accept(ItemConstants.carrot_juice);
+                ev.accept(ItemConstants.purpur_drink);
 
                 ev.accept(ItemConstants.dough_ball);
                 ev.accept(ItemRegistry.raw_player_bit.get());

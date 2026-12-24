@@ -18,6 +18,11 @@ public class ItemRegistry {
     public static final Supplier<Item> toasted_bread = ITEMS.register("toasted_bread", () -> ItemConstants.toasted_bread);
 
 
+    /** Drinks / Juices */
+    public static final Supplier<Item> apple_juice = ITEMS.register("apple_juice", () -> ItemConstants.apple_juice);
+    public static final Supplier<Item> carrot_juice = ITEMS.register("carrot_juice", () -> ItemConstants.carrot_juice);
+    public static final Supplier<Item> purpur_drink = ITEMS.register("purpur_drink", () -> ItemConstants.purpur_drink);
+
     /** Bits */
     public static final Supplier<Item> player_bit = ITEMS.register("player_bit", () -> ItemConstants.player_bit);
     public static final Supplier<Item> villager_bit = ITEMS.register("villager_bit", () -> ItemConstants.villager_bit);
@@ -40,6 +45,9 @@ public class ItemRegistry {
     /** Tools / Weapons */
     public static final Supplier<Item> smite_tool = ITEMS.register("smite_tool", () -> ItemConstants.smite_tool);
     public static final Supplier<Item> bit_shearer = ITEMS.register("bit_shearer", () -> ItemConstants.bit_shearer);
+    public static final Supplier<Item> juicer = ITEMS.register("juicer", () -> ItemConstants.juicer);
+
+
 
     /** Curios Items */
     //Artifacts

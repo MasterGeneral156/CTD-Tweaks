@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "item": "minecraft:carrot"
+    },
+    "J": {
+      "item": "ctdtweaks:juicer", "data": 32767
+    }
+  },
+  "pattern": [
+    "F",
+    "J"
+  ],
+  "result": {
+    "id": "ctdtweaks:carrot_juice"
+  }
+}

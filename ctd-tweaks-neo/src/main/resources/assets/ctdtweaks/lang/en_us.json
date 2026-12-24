@@ -16,6 +16,10 @@
 	"item.ctdtweaks.raw_player_bit": "Raw Player Bit",
 	"item.ctdtweaks.raw_villager_bit": "Raw Villager Bit",
 
+	"item.ctdtweaks.purpur_drink": "Purpur Drink",
+	"item.ctdtweaks.apple_juice": "Apple Juice",
+	"item.ctdtweaks.carrot_juice": "Carrot Juice",
+
 	"item.ctdtweaks.pocket_cobble_generator": "Pocket Cobble Generator",
 	"item.ctdtweaks.pocket_cobble_generator.desc": "Generates 1 Cobble every second. \nRequires Lava & Water buckets in inventory.",
 	"item.ctdtweaks.repair_charm": "Repair Charm",
@@ -27,6 +31,7 @@
 	"item.ctdtweaks.combat_core": "Combat Core",
 	"item.ctdtweaks.smite_tool": "Smite Stick",
 	"item.ctdtweaks.bit_shearer": "Bit Shearer",
+	"item.ctdtweaks.juicer": "Hand Juicer",
 
 	"ctdtweaks.enchantedgold.no_xp": "You need at least 1 XP level to do this"
 }

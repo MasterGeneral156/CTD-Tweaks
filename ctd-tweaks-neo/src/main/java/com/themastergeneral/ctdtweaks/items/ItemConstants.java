@@ -16,6 +16,11 @@ public class ItemConstants {
     public static CTDConsumableItem dough_ball = new CTDConsumableItem(2, 0.2F);
     public static CTDConsumableItem toasted_bread = new CTDConsumableItem(5, 0.7F);
 
+    /** Juices & Drinks */
+    public static CTDConsumableItem apple_juice = new CTDConsumableItem(4, 0.8F);
+    public static CTDConsumableItem carrot_juice = new CTDConsumableItem(3, 1F);
+    public static CTDConsumableItem purpur_drink = new CTDConsumableItem(4, 0.4F);
+
     /** Food Bits */
     public static CTDConsumableItem player_bit = new CTDConsumableItem(4, 0.2F);
     public static CTDConsumableItem villager_bit = new CTDConsumableItem(2, 0.05F);
@@ -32,11 +37,12 @@ public class ItemConstants {
     /** Misc materials & ingredients */
     public static GlowingItem enchanted_gold_ingot = new GlowingItem();
     public static GlowingItem enchanted_gold_nugget = new GlowingItem();
-    public static CTDDurabilityItem combat_core = new CTDDurabilityItem(new Item.Properties(), 128);
+    public static CTDDurabilityItem combat_core = new CTDDurabilityItem(new Item.Properties(), 1024);
+    public static CTDDurabilityItem juicer = new CTDDurabilityItem(new Item.Properties(), 196);
 
     /** Tools / Weapons */
-    public static SmiteTool smite_tool = new SmiteTool(64);
-    public static BitShearer bit_shearer = new BitShearer(96);
+    public static SmiteTool smite_tool = new SmiteTool(384);
+    public static BitShearer bit_shearer = new BitShearer(196);
 
 
     /** Curios Items */
