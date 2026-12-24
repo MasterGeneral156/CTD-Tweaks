@@ -5,6 +5,7 @@ import com.themastergeneral.ctdtweaks.items.curios.artifacts.CobbleGenItem;
 import com.themastergeneral.ctdcore.item.CTDConsumableItem;
 import com.themastergeneral.ctdcore.item.CTDFuelItem;
 import com.themastergeneral.ctdtweaks.items.curios.artifacts.RepairCharmItem;
+import com.themastergeneral.ctdtweaks.items.tools.BitShearer;
 import com.themastergeneral.ctdtweaks.items.tools.SmiteTool;
 import net.minecraft.world.item.Item;
 
