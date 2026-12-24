@@ -3,7 +3,7 @@
   "category": "misc",
   "key": {
     "F": {
-      "item": "minecraft:carrot"
+      "tag": "c:crops/carrot"
     },
     "J": {
       "item": "ctdtweaks:juicer", "data": 32767
